@@ -7,14 +7,14 @@ export default function Hero() {
       className="relative bg-[#0d0d0d] text-white overflow-hidden"
     >
       <div className="relative min-h-[580px] sm:min-h-[640px] flex items-center">
-        {/* Imagen con un encuadre más abierto y natural */}
+        {/* Imagen con encuadre ajustado en móvil para mostrar el rostro */}
         <img
           src={heroImg}
           alt="Castellana Asesores en Derecho"
-          className="absolute inset-0 w-full h-full object-cover object-[center_30%] opacity-80"
+          className="absolute inset-0 w-full h-full object-cover object-[78%_20%] sm:object-[center_30%] opacity-80"
         />
-        {/* Degradado lateral suave para legibilidad del texto */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0d0d0d] via-[#0d0d0d]/60 to-transparent" />
+        {/* Degradado adaptable: vertical en móvil para legibilidad, lateral en escritorio */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0d0d0d]/55 via-[#0d0d0d]/65 to-[#0d0d0d]/85 sm:bg-gradient-to-r sm:from-[#0d0d0d] sm:via-[#0d0d0d]/60 sm:to-transparent" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
           <div className="max-w-2xl">
