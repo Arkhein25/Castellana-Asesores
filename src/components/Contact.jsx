@@ -15,7 +15,7 @@ export default function Contact() {
     e.preventDefault();
     const textoWhatsApp = `Hola Castellana Asesores, soy ${formData.nombre}. Consulto por: ${formData.servicio} (${formData.asunto}). ${formData.mensaje}`;
     window.open(
-      `https://wa.me/34618184769?text=${encodeURIComponent(textoWhatsApp)}`,
+      `https://wa.me/34658184769?text=${encodeURIComponent(textoWhatsApp)}`,
       "_blank",
     );
   };
