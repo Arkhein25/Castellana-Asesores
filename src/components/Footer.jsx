@@ -1,6 +1,15 @@
 import logoCA from "../assets/LogoCA.png";
+import { SITE_CONFIG } from "../config/siteConfig";
 
 export default function Footer() {
+  const routes = SITE_CONFIG.routes || {
+    home: "#inicio",
+    faq: "#faq",
+    terms: "#terminos",
+    privacy: "#privacidad",
+    cookies: "#cookies",
+  };
+
   return (
     <>
       <footer className="bg-[#201d18] text-stone-300 pt-20 pb-12 border-t border-white/10">
@@ -9,7 +18,7 @@ export default function Footer() {
           <div className="space-y-5">
             <img
               src={logoCA}
-              alt="Castellana Asesores"
+              alt={SITE_CONFIG.shortName}
               className="h-14 w-auto object-contain"
             />
             <p className="text-sm text-stone-400 leading-relaxed">
@@ -121,7 +130,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm">
               <li>
                 <a
-                  href="#faq"
+                  href={routes.faq}
                   className="hover:text-[#9e8a6b] transition-colors"
                 >
                   Preguntas Frecuentes (FAQ)
@@ -129,7 +138,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="#privacidad"
+                  href={routes.privacy}
                   className="hover:text-[#9e8a6b] transition-colors"
                 >
                   Política de Privacidad
@@ -137,7 +146,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="#cookies"
+                  href={routes.cookies}
                   className="hover:text-[#9e8a6b] transition-colors"
                 >
                   Política de Cookies
@@ -152,11 +161,11 @@ export default function Footer() {
               Oficina
             </h4>
             <p className="text-sm text-stone-400 leading-relaxed mb-5">
-              Calle Bravo Murillo 377 piso 7 puerta A – C. P. 28020 Madrid.
+              {SITE_CONFIG.address}.
             </p>
             <div className="space-y-3">
               <a
-                href="tel:+34658184769"
+                href={SITE_CONFIG.phone.telHref}
                 className="flex items-center gap-3 px-4 py-3 bg-[#2a2620] hover:bg-[#342f28] border border-white/5 rounded-lg text-white font-semibold text-sm transition-colors shadow-sm"
               >
                 <svg
@@ -172,10 +181,10 @@ export default function Footer() {
                     d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
                   />
                 </svg>
-                <span>+34 658 18 47 69</span>
+                <span>{SITE_CONFIG.phone.display}</span>
               </a>
               <a
-                href="mailto:jose@extranjeriaasesores.es"
+                href={`mailto:${SITE_CONFIG.email}`}
                 className="flex items-center gap-3 px-4 py-3 bg-[#2a2620] hover:bg-[#342f28] border border-white/5 rounded-lg text-stone-200 text-sm transition-colors shadow-sm overflow-hidden"
               >
                 <svg
@@ -191,7 +200,7 @@ export default function Footer() {
                     d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                   />
                 </svg>
-                <span className="truncate">jose@extranjeriaasesores.es</span>
+                <span className="truncate">{SITE_CONFIG.email}</span>
               </a>
             </div>
           </div>
@@ -200,15 +209,19 @@ export default function Footer() {
         {/* Barra inferior de Copyright */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 flex flex-col sm:flex-row justify-between items-center text-sm text-stone-400 gap-4">
           <p>
-            Copyright © 2026 Castellana Asesores. Todos los derechos reservados.
+            Copyright © 2026 {SITE_CONFIG.shortName}. Todos los derechos
+            reservados.
           </p>
           <div className="flex gap-6">
-            <a href="#terminos" className="hover:text-white transition-colors">
+            <a
+              href={routes.terms}
+              className="hover:text-white transition-colors"
+            >
               Términos & Condiciones
             </a>
             <span>|</span>
             <a
-              href="#privacidad"
+              href={routes.privacy}
               className="hover:text-white transition-colors"
             >
               Política de privacidad
@@ -219,7 +232,7 @@ export default function Footer() {
 
       {/* Botón flotante de WhatsApp con el icono exacto y estilizado */}
       <a
-        href="https://wa.me/34658184769"
+        href={SITE_CONFIG.getWhatsappUrl()}
         target="_blank"
         rel="noreferrer"
         aria-label="Contactar por WhatsApp"
