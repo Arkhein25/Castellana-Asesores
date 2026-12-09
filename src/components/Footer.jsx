@@ -26,7 +26,6 @@ export default function Footer() {
               Madrid. Comprometidos con tu seguridad jurídica y el éxito de tus
               trámites migratorios.
             </p>
-            {/* Iconos de Redes Sociales */}
             <div className="flex items-center gap-3 pt-2">
               <a
                 href="#"
@@ -155,7 +154,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Columna 4: Oficina con los botones idénticos a la captura */}
+          {/* Columna 4: Oficina */}
           <div>
             <h4 className="text-white font-serif-title font-bold text-lg mb-5 tracking-wide">
               Oficina
@@ -230,7 +229,7 @@ export default function Footer() {
         </div>
       </footer>
 
-      {/* Botón flotante de WhatsApp con el icono exacto y estilizado */}
+      {/* Botón flotante de WhatsApp */}
       <a
         href={SITE_CONFIG.getWhatsappUrl()}
         target="_blank"
