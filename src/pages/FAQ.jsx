@@ -3,12 +3,12 @@ import { SITE_CONFIG } from "../config/siteConfig";
 
 const FAQS = [
   {
-    q: "¿Cómo puedo solicitar una cita o hacer una primera consulta?",
+    q: "¿Cómo puedo solicitar una cita o hacer una primera consulta en Madrid?",
     a: `Puedes escribirnos directamente a través del formulario de la web, por WhatsApp o llamando al ${SITE_CONFIG.phone.display}. También atendemos con cita previa en nuestra oficina de ${SITE_CONFIG.address}.`,
   },
   {
     q: "¿Qué trámites de extranjería y nacionalidad gestionáis?",
-    a: "Asesoramos y tramitamos arraigos, reagrupación familiar, renovaciones y modificaciones de residencia y trabajo, autorizaciones por estudios/prácticas, recursos administrativos y solicitudes de nacionalidad española por residencia.",
+    a: "Asesoramos y tramitamos arraigos, reagrupación familiar, renovaciones y modificaciones de residencia y trabajo, autorizaciones por estudios o prácticas, recursos administrativos y solicitudes de nacionalidad española por residencia.",
   },
   {
     q: "¿El envío de un mensaje o consulta por WhatsApp implica ya un encargo formal?",
@@ -19,8 +19,12 @@ const FAQS = [
     a: "Depende del trámite, pero suele ser útil contar con pasaporte completo en vigor, NIE (si ya lo tienes), volante de empadronamiento, justificación de medios económicos o contrato/oferta laboral y resoluciones o notificaciones anteriores si las hubiera.",
   },
   {
-    q: "¿Puedo gestionar mi trámite si no vivo en el centro de Madrid o prefiero seguimiento online?",
+    q: "¿Puedo gestionar mi trámite si vivo fuera del centro de Madrid o prefiero seguimiento online?",
     a: "Sí. Podemos coordinar consultas presenciales en Madrid y también hacer seguimiento y envío de documentación de forma ágil a distancia cuando el procedimiento lo permita.",
+  },
+  {
+    q: "¿Qué ocurre si me deniegan una solicitud de residencia o nacionalidad?",
+    a: "Revisamos la resolución denegatoria y los plazos legales disponibles para valorar la presentación de un recurso de reposición, recurso de alzada o recurso contencioso-administrativo según el caso.",
   },
 ];
 
@@ -35,14 +39,14 @@ export default function FAQ() {
       <div className="max-w-4xl mx-auto">
         <div className="mb-10">
           <p className="text-xs uppercase tracking-widest text-[#d4bd99] font-semibold">
-            {SITE_CONFIG.shortName} · Centro de Ayuda
+            {SITE_CONFIG.shortName} · Centro de Ayuda en Madrid
           </p>
           <h1 className="mt-2 text-2xl sm:text-4xl font-bold text-white">
-            Preguntas Frecuentes (FAQ)
+            Preguntas Frecuentes sobre Extranjería y Nacionalidad
           </h1>
           <p className="mt-3 text-sm sm:text-base text-stone-400">
-            Respuestas claras sobre consultas, citas y trámites de extranjería y
-            nacionalidad.
+            Respuestas claras sobre consultas, citas previas, documentación y
+            trámites de extranjería y nacionalidad española en Madrid.
           </p>
         </div>
 
@@ -57,7 +61,7 @@ export default function FAQ() {
                 <button
                   type="button"
                   onClick={() => setOpenIndex(isOpen ? -1 : idx)}
-                  className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-white/[0.03] transition-colors"
+                  className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-white/[0.03] transition-colors cursor-pointer"
                 >
                   <span className="text-sm sm:text-base font-semibold text-white">
                     {item.q}
@@ -78,17 +82,27 @@ export default function FAQ() {
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4">
           <a
-            href="#inicio"
+            href={SITE_CONFIG.routes.home}
             className="text-xs font-bold uppercase tracking-widest text-[#d4bd99] hover:text-white transition-colors"
           >
             ← Volver al inicio
           </a>
-          <a
-            href="#contacto"
-            className="px-6 py-3 bg-[#9e8a6b] hover:bg-[#8a7759] text-white text-xs font-bold uppercase tracking-widest rounded transition-colors"
-          >
-            Solicitar Cita
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href={SITE_CONFIG.getWhatsappUrl()}
+              target="_blank"
+              rel="noreferrer"
+              className="px-5 py-3 bg-[#1c1c1c] hover:bg-[#262626] border border-white/15 text-white text-xs font-bold uppercase tracking-widest rounded transition-colors"
+            >
+              Consultar por WhatsApp
+            </a>
+            <a
+              href="#contacto"
+              className="px-6 py-3 bg-[#9e8a6b] hover:bg-[#8a7759] text-white text-xs font-bold uppercase tracking-widest rounded transition-colors"
+            >
+              Solicitar Cita
+            </a>
+          </div>
         </div>
       </div>
     </section>
