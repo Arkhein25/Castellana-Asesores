@@ -2,9 +2,10 @@ export const SITE_CONFIG = {
   brandName: "Castellana Asesores en Derecho",
   shortName: "Castellana Asesores",
   domain: "extranjeriaasesores.es",
+  siteUrl: "https://extranjeriaasesores.es",
   legalHolder: "[NOMBRE / RAZÓN SOCIAL DEL TITULAR]",
   nifCif: "[NIF/CIF]",
-  email: "jpizarrogestiongmail.com",
+  email: "jpizarrogestion@gmail.com",
   address: "Calle Bravo Murillo 377 piso 7 puerta A – C. P. 28020 Madrid",
   phone: {
     display: "+34 658 18 47 69",
