@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SITE_CONFIG } from "../config/siteConfig";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -13,10 +14,12 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const textoWhatsApp = `Hola Castellana Asesores, soy ${formData.nombre}. Consulto por: ${formData.servicio} (${formData.asunto}). ${formData.mensaje}`;
+    const asuntoParte = formData.asunto ? ` (${formData.asunto})` : "";
+    const textoWhatsApp = `Hola ${SITE_CONFIG.shortName}, soy ${formData.nombre}. Consulto por: ${formData.servicio}${asuntoParte}. ${formData.mensaje}`;
     window.open(
-      `https://wa.me/34658184769?text=${encodeURIComponent(textoWhatsApp)}`,
+      SITE_CONFIG.getWhatsappUrl(textoWhatsApp),
       "_blank",
+      "noreferrer",
     );
   };
 
@@ -29,7 +32,7 @@ export default function Contact() {
         {/* Columna Izquierda: Datos del Despacho */}
         <div className="lg:col-span-5 space-y-8">
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight">
-            Solicita una Consulta Personalizada
+            Solicita una Consulta Personalizada en Madrid
           </h2>
 
           <div className="space-y-6 pt-4">
@@ -58,7 +61,7 @@ export default function Contact() {
               <div>
                 <h3 className="font-bold text-white">Dirección</h3>
                 <p className="text-sm text-stone-300 mt-1">
-                  Calle Bravo Murillo 377 piso 7 puerta A – C. P. 28020 Madrid.
+                  {SITE_CONFIG.address}.
                 </p>
               </div>
             </div>
@@ -82,10 +85,10 @@ export default function Contact() {
               <div>
                 <h3 className="font-bold text-white">Email</h3>
                 <a
-                  href="mailto:jose@extranjeriaasesores.es"
+                  href={`mailto:${SITE_CONFIG.email}`}
                   className="text-sm text-stone-300 hover:text-[#c5b08e] mt-1 block"
                 >
-                  jose@extranjeriaasesores.es
+                  {SITE_CONFIG.email}
                 </a>
               </div>
             </div>
@@ -143,7 +146,7 @@ export default function Contact() {
                 <input
                   type="tel"
                   required
-                  placeholder="Tu teléfono(+34 987654321)"
+                  placeholder="Tu teléfono (+34 987654321)"
                   value={formData.telefono}
                   onChange={(e) =>
                     setFormData({ ...formData, telefono: e.target.value })
@@ -232,7 +235,15 @@ export default function Contact() {
                 }
                 className="rounded border-stone-300 text-[#9e8a6b] focus:ring-[#9e8a6b]"
               />
-              <span>He leído y acepto la Política de Privacidad</span>
+              <span>
+                He leído y acepto la{" "}
+                <a
+                  href={SITE_CONFIG.routes.privacy}
+                  className="underline font-medium text-[#1a1a1a] hover:text-[#9e8a6b]"
+                >
+                  Política de Privacidad
+                </a>
+              </span>
             </label>
 
             <button

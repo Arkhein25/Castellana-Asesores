@@ -31,11 +31,11 @@ export default function AboutStats() {
         {/* Cabecera dividida en 2 columnas */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start pb-12 border-b border-stone-300">
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-semibold leading-tight text-[#111111]">
-            Especialistas en Derecho de Extranjería
+            Especialistas en Derecho de Extranjería en Madrid
           </h2>
           <p className="text-stone-700 text-base sm:text-lg leading-relaxed">
-            Ofrecemos asesoramiento legal integral para que tu proceso de
-            residencia sea sencillo y seguro, acompañándote en cada paso para
+            Ofrecemos asesoramiento legal integral en Madrid para que tu proceso
+            de residencia sea sencillo y seguro, acompañándote en cada paso para
             asegurar el éxito de tus solicitudes de residencia y trabajo,
             visados y nacionalidad española.
           </p>
@@ -64,8 +64,8 @@ export default function AboutStats() {
                 Asesoría Legal Especializada
               </h3>
               <p className="mt-2 text-sm text-stone-600 leading-relaxed">
-                Expertos y dedicados exclusivamente en resolver tus trámites de
-                extranjería con rigor y profesionalidad.
+                Abogados dedicados exclusivamente a resolver tus trámites de
+                extranjería y nacionalidad en España con rigor jurídico.
               </p>
             </div>
           </div>
@@ -91,8 +91,8 @@ export default function AboutStats() {
                 Atención Personalizada
               </h3>
               <p className="mt-2 text-sm text-stone-600 leading-relaxed">
-                Entendemos que cada caso es único. Te acompañamos en cada paso
-                de tu proceso migratorio en España.
+                Estudiamos cada expediente de forma individual y te acompañamos
+                en cada etapa de tu proceso migratorio en Madrid y toda España.
               </p>
             </div>
           </div>
@@ -118,8 +118,8 @@ export default function AboutStats() {
                 Precios Asequibles
               </h3>
               <p className="mt-2 text-sm text-stone-600 leading-relaxed">
-                Ofrecemos presupuestos cerrados y sin sorpresas, ajustados a tus
-                necesidades y con facilidades de pago.
+                Ofrecemos presupuestos cerrados y transparentes, adaptados a
+                cada trámite y con facilidades de pago.
               </p>
             </div>
           </div>
@@ -143,8 +143,8 @@ export default function AboutStats() {
             <div>
               <h3 className="text-xl font-bold text-[#111111]">Gestión Ágil</h3>
               <p className="mt-2 text-sm text-stone-600 leading-relaxed">
-                Optimizamos la revisión y presentación de tus documentos para
-                evitar retrasos y maximizar las posibilidades de éxito.
+                Revisamos y preparamos tu documentación con precisión para
+                evitar requerimientos o retrasos innecesarios.
               </p>
             </div>
           </div>
@@ -190,14 +190,13 @@ export default function AboutStats() {
   );
 }
 
-// Componente auxiliar para animar el conteo de los números
 function Counter({ target, suffix, trigger }) {
   const [count, setCount] = useState(0);
 
   useEffect(() => {
     if (!trigger) return;
     let start = 0;
-    const duration = 1500; // 1.5 segundos de animación
+    const duration = 1500;
     const steps = 40;
     const increment = target / steps;
     const stepTime = duration / steps;
