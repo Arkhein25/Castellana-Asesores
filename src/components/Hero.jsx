@@ -7,22 +7,25 @@ export default function Hero() {
       className="relative bg-[#0d0d0d] text-white overflow-hidden"
     >
       <div className="relative min-h-[580px] sm:min-h-[640px] flex items-center">
-        {/* Imagen con encuadre ajustado en móvil para mostrar el rostro */}
         <img
           src={heroImg}
-          alt="Castellana Asesores en Derecho"
+          alt="Abogado especialista en extranjería y nacionalidad en Castellana Asesores en Madrid"
           className="absolute inset-0 w-full h-full object-cover object-[78%_20%] sm:object-[center_30%] opacity-80"
         />
-        {/* Degradado adaptable: vertical en móvil para legibilidad, lateral en escritorio */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#0d0d0d]/55 via-[#0d0d0d]/65 to-[#0d0d0d]/85 sm:bg-gradient-to-r sm:from-[#0d0d0d] sm:via-[#0d0d0d]/60 sm:to-transparent" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
           <div className="max-w-2xl">
             <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-bold leading-[1.15] text-white drop-shadow-md">
-              Castellana Asesores en Derecho, Líder en Extranjería
+              Abogados de Extranjería y Nacionalidad en Madrid
             </h1>
+            <p className="mt-4 text-sm sm:text-base text-stone-200 max-w-xl leading-relaxed">
+              Castellana Asesores en Derecho: asesoramiento jurídico en arraigo,
+              permisos de residencia y trabajo, reagrupación familiar y
+              nacionalidad española.
+            </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="#contacto"
                 className="px-7 py-3.5 bg-[#9e8a6b] hover:bg-[#8a7759] text-white text-xs font-bold uppercase tracking-widest transition-colors rounded shadow-lg"

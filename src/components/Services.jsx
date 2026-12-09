@@ -2,7 +2,7 @@ const serviciosGenerales = [
   {
     titulo: "Penal",
     detalle:
-      "ASISTENCIA EN COMISARÍA – HURTO – ROBO ALCOHOLEMIA – LESIONES – SALUD PÚBLICA DELITOS GRAVES",
+      "ASISTENCIA EN COMISARÍA – HURTO – ROBO – ALCOHOLEMIA – LESIONES – SALUD PÚBLICA – DELITOS GRAVES",
     icono: (
       <svg
         className="w-8 h-8"
@@ -22,7 +22,7 @@ const serviciosGenerales = [
   {
     titulo: "Civil",
     detalle:
-      "DIVORCIO PENSIONES DE ALIMENTOS DESAHUCIOS – ACCIDENTES DE TRÁFICO ARRENDAMIENTOS",
+      "DIVORCIOS – PENSIONES DE ALIMENTOS – DESAHUCIOS – ACCIDENTES DE TRÁFICO – ARRENDAMIENTOS",
     icono: (
       <svg
         className="w-8 h-8"
@@ -41,7 +41,7 @@ const serviciosGenerales = [
   },
   {
     titulo: "Laboral",
-    detalle: "DESPIDOS – RECLAMACIONES DE SALARIOS Y DERECHOS",
+    detalle: "DESPIDOS – RECLAMACIONES DE SALARIOS Y DERECHOS LABORALES",
     icono: (
       <svg
         className="w-8 h-8"
@@ -53,7 +53,7 @@ const serviciosGenerales = [
           strokeLinecap="round"
           strokeLinejoin="round"
           strokeWidth={1.8}
-          d="M21 132V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2h14a2 2 0 002-2v-4zM7 7h10M7 11h10"
+          d="M21 13V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2h14a2 2 0 002-2v-4zM7 7h10M7 11h10"
         />
       </svg>
     ),
@@ -64,46 +64,47 @@ const serviciosExtranjeria = [
   {
     titulo: "Arraigos",
     descripcion:
-      "Tramitamos tu autorización de residencia por circunstancias excepcionales/ arraigos con total seguridad jurídica.",
+      "Tramitamos tu autorización de residencia por circunstancias excepcionales y arraigos en España con seguridad jurídica.",
   },
   {
     titulo: "Residencia y Trabajo",
     descripcion:
-      "Gestionamos tu permiso para trabajar en España, ya sea por cuenta ajena o emprendiendo tu propio negocio.",
+      "Gestionamos tu permiso de residencia y trabajo en Madrid y toda España, por cuenta ajena o por cuenta propia.",
   },
   {
     titulo: "Nacionalidad Española",
     descripcion:
-      "Tramitamos todo el proceso para obtener la nacionalidad española, desde el examen, jura, hasta que obtener el DNI y pasaporte.",
+      "Acompañamos todo el proceso de nacionalidad española, desde la preparación y examen hasta la jura, DNI y pasaporte.",
   },
   {
     titulo: "Reagrupación Familiar",
     descripcion:
-      "Facilitamos el proceso legal para reagrupar a tus seres queridos y puedan vivir contigo en España legalmente.",
+      "Facilitamos el trámite de reagrupación familiar para que tu cónyuge, pareja, hijos o ascendientes residan contigo legalmente.",
   },
   {
     titulo: "Visados de Estudiante",
     descripcion:
-      "Tramitamos tu estancia por estudios, prórrogas y modificaciones de permisos para trabajar por cuenta ajena y cuenta propia.",
+      "Tramitamos estancias por estudios, prórrogas y modificaciones de estancia a permiso de residencia y trabajo.",
   },
   {
     titulo: "Residencia Comunitaria",
     descripcion:
-      "Gestión rápida, permisos de residencia de familiar de ciudadano de la Unión Europea, para cónyuges, parejas de hecho, hijos y adopciones.",
+      "Gestión de tarjetas y permisos de familiar de ciudadano de la Unión Europea para cónyuges, parejas, hijos y familiares.",
   },
   {
     titulo: "Recursos Administrativos",
     descripcion:
-      "Si han denegado tu solicitud y trabajo, interponemos los correspondientes recursos: reposición, alzada y recurso contencioso administrativo.",
+      "Si han denegado tu solicitud de residencia, trabajo o nacionalidad, interponemos recursos de reposición, alzada y contencioso-administrativo.",
   },
   {
     titulo: "Prórrogas de Estancia",
     descripcion:
-      "Gestionamos la renovación de tu estancia por estudios o la modificación a un permiso de residencia y trabajo tras finalizar tu formación.",
+      "Gestionamos la prórroga de estancia por estudios o su modificación a residencia y trabajo al finalizar tu formación.",
   },
   {
     titulo: "Asilo y Protección Internacional",
-    descripcion: "Asesoramiento en protección internacional.",
+    descripcion:
+      "Asesoramiento legal y acompañamiento en solicitudes de asilo y protección internacional en España.",
   },
 ];
 
@@ -117,13 +118,13 @@ export default function Services() {
         {/* Nuestros Servicios */}
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#111111]">
-            Nuestros Servicios
+            Nuestros Servicios Jurídicos
           </h2>
           <div className="w-16 h-0.5 bg-[#9e8a6b] mx-auto my-5" />
           <p className="text-stone-600 text-base leading-relaxed">
-            Brindamos soluciones integrales a ciudadanos extranjeros que desean
-            vivir y trabajar legalmente en España. Nos encargamos de toda la
-            complejidad burocrática para que tú puedas centrarte en tu futuro.
+            Ofrecemos asesoramiento legal integral en Derecho de Extranjería y
+            Nacionalidad en Madrid, además de defensa jurídica en las áreas
+            penal, civil y laboral.
           </p>
         </div>
 
@@ -151,7 +152,7 @@ export default function Services() {
         <div id="extranjeria" className="mt-28 pt-16 border-t border-stone-300">
           <div className="text-center">
             <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#111111]">
-              Extranjería
+              Servicios de Extranjería y Nacionalidad
             </h2>
             <div className="w-16 h-0.5 bg-[#9e8a6b] mx-auto mt-5" />
           </div>
